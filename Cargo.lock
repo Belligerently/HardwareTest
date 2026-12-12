@@ -4,8 +4,8 @@ version = 4
 
 [[package]]
 name = "aurora"
-version = "0.1.0"
-source = "git+https://github.com/Belligerently/aurora-rs#6bb637d610b841ba2299f32eaae00e03f259402c"
+version = "0.0.1"
+source = "git+https://github.com/Belligerently/aurora-rs?tag=v0.0.1#8ea049e0fb6ee0df7110447d738a515e379e15a4"
 
 [[package]]
 name = "hardwaretest"
