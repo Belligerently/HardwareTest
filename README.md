@@ -59,3 +59,6 @@ for n in left right both sweep; do python3 ~/AuroraOS/sdk/qoaconv.py /tmp/tones/
 ## License
 
 GPL-3.0, like AuroraOS.
+
+<p align="center">Built with Aurora RS</p>
+<p align="center"><a href="https://github.com/Belligerently/aurora-rs"><img src="https://raw.githubusercontent.com/Belligerently/aurora-rs/main/assets/logo.png" width="320" alt="Aurora RS"></a></p>
